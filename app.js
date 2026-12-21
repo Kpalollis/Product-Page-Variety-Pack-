@@ -3,6 +3,8 @@ const sizeButtons = [...document.querySelectorAll(".size-option")];
 const deliveryOptions = [...document.querySelectorAll(".delivery-option")];
 const summaryQuantity = document.querySelector(".summary-quantity");
 const summaryPrice = document.querySelector(".summary-price");
+const wishlistButton = document.querySelector(".wishlist-button");
+const wishlistLabel = document.querySelector(".wishlist-label");
 const heroImage = document.querySelector(".hero-image img");
 const galleryImages = [...document.querySelectorAll("[data-gallery-image]")];
 const productOptions = ["Κοτόπουλο για ενήλικους", "Σολομός για ηλικιωμένους", "Αρνί για κουτάβια"];
@@ -168,6 +170,7 @@ deliveryOptions.forEach((option) => {
     });
   });
 });
+
 
 document.querySelector(".cart-button").addEventListener("click", () => {
   const selectedOffer = offers.find((offer) => offer.checked);
