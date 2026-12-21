@@ -14,4 +14,3 @@ Open `index.html` in a browser. The mockup uses plain HTML, CSS, JavaScript, and
 - Switching between Mini and regular kibble also switches the main product image.
 - Switch between regular and mini kibble size.
 - Choose a product separately for every bag in any pack quantity; those quantity choices are preserved as the customer selects them.
-- Select a delivery method and toggle the wishlist.
